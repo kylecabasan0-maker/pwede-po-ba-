@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PWEDE PO BA MANLIGAW?</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+
+            background-color: red;
+            background-image: linear-gradient(
+                rgba(255, 0, 0, 0.5),
+                rgba(255, 0, 0, 0.5)
+            ),
+            url("background.jpg");
+
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            font-family: Arial, sans-serif;
+            color: white;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 50px;
+            text-shadow: 2px 2px 5px black;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 20px;
+        }
+
+        button {
+            width: 120px;
+            height: 55px;
+            border: none;
+            border-radius: 12px;
+
+            background-color: white;
+            color: red;
+
+            font-size: 20px;
+            font-weight: bold;
+
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        button:hover {
+            transform: scale(1.1);
+            background-color: pink;
+        }
+
+        #result {
+            margin-top: 25px;
+            font-size: 35px;
+            font-weight: bold;
+            text-shadow: 2px 2px 5px black;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>PWEDE PO BA MANLIGAW? ❤️</h1>
+
+    <div class="buttons">
+        <button onclick="yesAnswer()">YES ❤️</button>
+        <button onclick="noAnswer()">NO 😭</button>
+    </div>
+
+    <div id="result"></div>
+
+    <script>
+        function yesAnswer() {
+            document.getElementById("result").innerHTML = "YIS TAINA TYL ❤️";
+        }
+
+        function noAnswer() {
+            document.getElementById("result").innerHTML = "TRY AGAIN 😭";
+        }
+    </script>
+
+</body>
+</html>
